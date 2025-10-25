@@ -27,9 +27,8 @@ function Header(){
                     <NavLink to="/contact" className={({isActive}) => isActive ? "active" : undefined} title='contact'>Contact</NavLink>
                 </nav>
             </div>
-            {user && <div className='bg-white'>
-                <p className='md:text-xl font-semibold pl-2' >Bienvenue {user.firstName}!</p>    
-            </div>}
+            {user && 
+                <p className='md:text-xl font-semibold text-white pl-2' >Bienvenue {user.firstName}!</p> }
         </header>
     )
 
