@@ -4,7 +4,7 @@ import './Footer.css'
 export default function Footer(){
 
     return (
-    <footer>
+    <footer >
         <p className='white'>&copy; 2025 MADADIS - Livraison rapide & Paiement sécurise</p>
         <nav>
             <a>Mentions légales |</a>
