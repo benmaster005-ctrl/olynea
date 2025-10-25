@@ -1,0 +1,18 @@
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #242424; 
+    font-size : .8rem; 
+    position: fixed;
+    padding: 1% 5%;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+.white{
+    color: white;
+}
+footer a{
+    color: #646cff;
+}

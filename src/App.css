@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+
+.flex{
+    display: flex;
+}
+.wrap{
+    flex-wrap: wrap;
+}
+.space-btw{
+    justify-content: space-between;
+}
+.center{
+    align-items: center;
+}
+.white{
+    color: #fff;
+}
+nav a{
+    margin-right: 4px;
+}
+.contact-title{
+    width: 100%;
+    color: #000;
+    text-align: center;
+    margin: 10px;
+}
+form{
+
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: #000;
+    
+}
+.form input{
+    outline: none;
+}
+.form input, textarea{
+    width: 100%;
+    margin-bottom: 5px;
+    border: none;
+    background-color: rgb(238, 238, 238);
+    padding: 1% 1.2%;
+    
+}
+.form input:last-of-type{
+    width: 100%;
+}
+.form textarea{
+    width: 100%;
+    
+}
+.form .submitButton{
+    text-align: center;
+    width: 100%;
+}
+.form button{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #000;
+    width: 100%;
+    color: #fff;
+    margin-top: 5px;
+
+}
+
+.form button:hover{
+    opacity: .8;
+}
+.product-container .product-item{
+    border-radius: 5px;
+    background-color: #fff;
+    padding: 2px;
+}
+.product-container{
+    padding: 10px;
+}
+
+.home-img{
+    position: relative;
+}
+
+.header-nav a:hover{
+    border-bottom: 2px solid lightgray;
+}
+.header-nav a.active{
+    color: #646cff;
+
+}
