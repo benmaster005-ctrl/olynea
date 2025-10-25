@@ -23,7 +23,7 @@ function Header(){
                 <nav className='header-nav flex justify-between text-sm md:text-base w-full text-white '>
                     <NavLink to="/product" className={({isActive}) => isActive ? "active" : undefined} title='produits'>Produits</NavLink>
                     <NavLink to="/category" className={({isActive}) => isActive ? "active" : undefined} title='categories'>Catégories</NavLink>
-                    <NavLink to="/basket" className={({isActive}) => isActive ? "active" : undefined} title='panier'>Panier{count && <sup className='text-xs md:text-base'>{cart.length}</sup>}</NavLink>
+                    <NavLink to="/cart" className={({isActive}) => isActive ? "active" : undefined} title='panier'>Panier{count && <sup className='text-xs md:text-base'>{cart.length}</sup>}</NavLink>
                     <NavLink to="/contact" className={({isActive}) => isActive ? "active" : undefined} title='contact'>Contact</NavLink>
                 </nav>
             </div>
