@@ -1,11 +1,11 @@
 import { Route, Routes } from "react-router-dom";
 import Home from "../pages/Home";
-import Contact from "../pages/contact";
+import Contact from "../pages/Contact";
 import ProductPage from "../pages/ProductPage";
 import ProductDetailPage from "../pages/ProductDetailPage";
 import CategoriesPage from "../pages/CategoriesPage";
 import CartPage from "../pages/CartPage";
-import LoginPage from "../pages/loginPage";
+import LoginPage from "../pages/LoginPage";
 
 
 function Routers(){
