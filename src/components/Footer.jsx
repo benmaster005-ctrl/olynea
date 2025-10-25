@@ -1,10 +1,9 @@
 import { Link } from 'react-router-dom'
-import './Footer.css'
 
 export default function Footer(){
 
     return (
-    <footer >
+    <footer className="flex flex-col justify-center items-center md:flex-row md:justify-between md:px-15 py-5 text-xs mt-auto bg-black text-white "  >
         <p className='white'>&copy; 2025 MADADIS - Livraison rapide & Paiement sécurise</p>
         <nav>
             <a>Mentions légales |</a>
