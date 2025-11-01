@@ -9,9 +9,11 @@ export default function CategoriesPage(){
 
     const [categories, setCategories] = useState([])
     const [error, setError] = useState(null)
+    const [slug, setSlug] = useState(null)
     const [reload, setReload] = useState(0)
+    const [click, setClick] = useState(true)
     const navigate = useNavigate()
-    const {categoryName} = useParams()
+    
 
     useEffect(() => {
         (async() => {
@@ -22,8 +24,11 @@ export default function CategoriesPage(){
 
     const handleClick = (slug) => {
         navigate(`/category/${slug}`)
+        setSlug(slug)
         setReload(prev => prev + 1)
+        setClick(false)
     }
+  
     if(error){
         return <Error></Error>
     }
@@ -37,8 +42,8 @@ export default function CategoriesPage(){
                 <Link className="mb-5 text-sm text-black hover:text-gray-500 font-medium" key={index} onClick={() => handleClick(category.slug)} >{category.name}</Link>
             ))}
             </div>
-            <ProductLists src={`https://dummyjson.com/products?sortBy=rating&order=desc`} onError={setError}></ProductLists>
-            <ProductLists key={reload} src={`https://dummyjson.com/products/category/${categoryName}`}></ProductLists>
+            {click && <ProductLists src={`https://dummyjson.com/products?sortBy=rating&order=desc`} onError={setError}></ProductLists>}
+            <ProductLists key={reload} src={`https://dummyjson.com/products/category/${slug}`}></ProductLists>
         </div> 
     </>)
 }
